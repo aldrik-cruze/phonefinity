@@ -1,0 +1,11 @@
+{
+  "users": [
+    {
+      "email": "admin@phonefinity.local",
+      "name": "Admin",
+      "passwordHash": "$2a$08$vHRBYdjW62VvznPb4vSxkueP6MaAV/F/MIcpjTpdWLq/zOY.Np3Iy",
+      "isAdmin": true
+    }
+  ],
+  "audit": []
+}
